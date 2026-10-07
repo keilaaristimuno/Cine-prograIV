@@ -27,5 +27,6 @@ export class TipoButacaDirective {
    * Tipo de butaca recibido como entrada.
    * Admite enlace de propiedad [appTipoButaca]="butaca.tipo" o atributo fijo appTipoButaca="normal".
    */
-  readonly tipo = input<TipoButaca>('normal', { alias: 'appTipoButaca' });
+  readonly tipo = input<TipoButaca>(
+    'normal', { alias: 'appTipoButaca' });
 }

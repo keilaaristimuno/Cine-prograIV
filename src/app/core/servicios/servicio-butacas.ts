@@ -18,7 +18,7 @@ export class ServicioButacas {
   /**
    * Obtiene todas las butacas físicas activas de una sala específica,
    * ordenadas según la secuencia lógica de filas (A-I, JK, L-Q, R-T)
-   * y dentro de cada fila por número correlativo ascendente (numero ASC).
+   * y dentro de cada fila por número correlativo ascendente
    */
   async obtenerButacasPorSala(salaId: string): Promise<Butaca[]> {
     const cliente = this.servicioSupabase.cliente;
@@ -48,9 +48,9 @@ export class ServicioButacas {
   }
 
   /**
-   * Ordena las butacas respetando la secuencia canónica física:
+   * Ordena las butacas respetando la secuencia:
    * A -> B -> ... -> I -> JK -> L -> ... -> T
-   * y dentro de la misma fila por número ascendente (1..28 o 1..14).
+   * y dentro de la misma fila por número ascendente
    */
   ordenarButacas(butacas: Butaca[]): Butaca[] {
     const ordenMap = new Map<string, number>();
