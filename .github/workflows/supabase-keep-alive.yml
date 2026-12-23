@@ -1,10 +1,10 @@
 name: Mantener Supabase activo
 
 # El plan gratuito de Supabase pausa el proyecto tras una semana sin actividad.
-# Esta tarea hace una consulta mínima cada 3 días para mantenerlo activo.
+# Esta tarea hace una consulta cada 6 horas
 on:
   schedule:
-    - cron: '0 12 */3 * *'
+    - cron: '17 */6 * * *'
   workflow_dispatch:
 
 jobs:
